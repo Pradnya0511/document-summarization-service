@@ -1,0 +1,20 @@
+# Interactive docs
+Open http://127.0.0.1:8000/docs -> POST /summarize -> Try it out
+
+# Short summary (default)
+curl -X POST "http://127.0.0.1:8000/summarize" -F "file=@sample.pdf"
+
+# Detailed summary
+curl -X POST "http://127.0.0.1:8000/summarize?style=detailed" -F "file=@sample.docx"
+
+# Bullet-point summary
+curl -X POST "http://127.0.0.1:8000/summarize?style=bullets" -F "file=@sample.pdf"
+
+# Expected JSON response shape
+{
+  "filename": "sample.pdf",
+  "style": "bullets",
+  "word_count": 1840,
+  "chunks_created": 2,
+  "summary": "- First important point from the document.\n- Another important point."
+}
