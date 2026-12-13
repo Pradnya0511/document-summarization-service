@@ -20,3 +20,4 @@ A FastAPI REST API that accepts PDF and DOCX files, extracts text, splits long t
    .\.venv\Scripts\Activate.ps1
    # macOS/Linux:
    source .venv/bin/activate
+   py -m uvicorn app.main:app --reload
