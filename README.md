@@ -67,7 +67,7 @@ document-summarization-service/
 
 Step 1: Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/Pradnya0511/document-summarization-service
 
 Step 2: Open the project folder
 
