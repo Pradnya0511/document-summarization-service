@@ -61,7 +61,7 @@ document-summarization-service/
 │
 ├── requirements.txt
 │
-└── README.md
+└── README.md 
 
 6. Installation and Setup
 
